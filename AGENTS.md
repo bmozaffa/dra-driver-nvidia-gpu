@@ -24,6 +24,7 @@ This project follows the [Kubernetes AI Tool Usage Policy](https://www.kubernete
 
 | Path | What lives there |
 | --- | --- |
+| [`.agents/skills/`](.agents/skills/) | Shared skill catalog with a one-directory-per-skill layout: `.agents/skills/<skill-name>/SKILL.md` contains each skill's instructions. |
 | [api/nvidia.com/resource/v1beta1/](api/nvidia.com/resource/v1beta1/) | `ComputeDomain`, `GpuConfig`, `ComputeDomainConfig`, `MigConfig`, `VfioDeviceConfig`, sharing/IOMMU types, and their validation (`validate.go`). Hand-written except `zz_generated.deepcopy.go`. |
 | [cmd/gpu-kubelet-plugin/](cmd/gpu-kubelet-plugin/) | GPU kubelet plugin: NVML/nvidia-smi device discovery, MIG, sharing, time-slicing. |
 | [cmd/compute-domain-kubelet-plugin/](cmd/compute-domain-kubelet-plugin/) | ComputeDomain kubelet plugin: node-local IMEX channel/domain setup. |

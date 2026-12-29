@@ -15,6 +15,12 @@ We have full documentation on how to get started contributing here:
 For documentation changes in this repository, follow the [documentation style guide](site/content/contribute/style-guide.md).
 The [documentation contributor guide](site/content/contribute/docs.md) covers local preview and release updates.
 
+## Agent skills
+
+The shared repository skill catalog is in [`.agents/skills/`](.agents/skills/).
+Use a one-directory-per-skill layout: `.agents/skills/<skill-name>/SKILL.md` contains each skill's instructions.
+Keep any supporting files in the same skill directory.
+
 ## Mentorship
 
 - [Mentoring Initiatives](https://k8s.dev/community/mentoring) - We have a diverse set of mentorship programs available that are always looking for volunteers!

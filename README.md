@@ -97,6 +97,9 @@ $ kubectl logs pod -n gpu-test2 --all-containers --prefix
 
 Contributions require a Developer Certificate of Origin (DCO, see [CONTRIBUTING.md](https://github.com/kubernetes-sigs/dra-driver-nvidia-gpu/blob/main/CONTRIBUTING.md)).
 
+The shared [agent skill catalog](.agents/skills/) uses a one-directory-per-skill layout.
+Each skill's instructions are in `.agents/skills/<skill-name>/SKILL.md`.
+
 ## Support
 
 Please open an issue on the GitHub project for questions and for reporting problems.
